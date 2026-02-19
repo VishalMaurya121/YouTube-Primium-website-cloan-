@@ -1,0 +1,370 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Roboto", sans-serif;
+    overflow-x: hidden;
+}
+
+.navbar {
+    /*  flex-wrap: wrap; */
+    position: sticky;
+    top: 0 0 0 0;
+    background-color: black;
+    padding: 9px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.firstpart,
+.thirdpart {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 1.5rem;
+}
+
+.thirdpart {
+    padding-right: 20px;
+}
+
+.firstpart {
+    padding-left: 14px;
+}
+
+.secondpart {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 60%;
+    gap: 1rem;
+}
+
+.inputtext>input {
+    width: 100%;
+    background-color: black;
+    font-size: medium;
+    padding: 12px;
+    margin: 1px;
+    border-top-left-radius: 20px;
+    border-bottom-left-radius: 20px;
+    border: 1px solid #303030;
+    color: aliceblue;
+     
+}
+
+.inputtext {
+    width: 90%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: .01px;
+}
+
+.micicon {
+    padding: 7px;
+    background-color: #303030;
+    border-radius: 50%;
+}
+
+.searchicon {
+    padding: 8.7px;
+    padding-left: 15px;
+    padding-right: 15px;
+    border-top-right-radius: 20px;
+    border-bottom-right-radius: 20px;
+    background-color: #303030;
+
+}
+
+.maincontainer {
+    max-width: 500px;
+    margin: auto;
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    justify-content: center;
+    gap: 1rem;
+}
+
+.uppersection {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: .5rem;
+}
+
+.membershipdiscription>p>a {
+    text-decoration: none;
+    color: rgb(37, 130, 192);
+}
+
+.tandcdiscription>a {
+    text-decoration: none;
+    color: rgb(37, 130, 192);
+
+}
+
+.discription {
+    font-size: 25px;
+    color: rgb(92, 90, 90);
+}
+
+.lowersection {
+    margin-top: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+
+}
+
+.getpremiumbtn>a {
+    text-decoration: none;
+    color: black;
+
+}
+
+.getpremiumbtn {
+    background-color: rgba(35, 35, 167, 0.884);
+    border-radius: 30px;
+    padding: 8px;
+    padding-left: 20px;
+    padding-right: 20px;
+    color: aliceblue;
+
+}
+
+.pricediscription {
+    font-size: 16x;
+    color: rgb(92, 90, 90);
+}
+
+.membershipdiscription>p {
+    color: rgb(92, 90, 90);
+}
+
+.featuressection {
+    margin-top: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: black;
+}
+
+.featurecontainer {
+    padding: 10px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+}
+
+.firstfeaturecard,
+.secondfeaturecard,
+.thirdfeaturecard {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 1px;
+    gap: .5rem;
+    border: 1px solid #ffff;
+    border-radius: 15px;
+    padding:10%;
+}
+
+.feature,
+.featuredescription {
+    color: aliceblue;
+    font-size: small;
+}
+
+.featureicon {
+    width: 60px;
+}
+
+.bgimg1 {
+    background-image: url(assets/bg1.jpeg);
+    height: 60vh;
+    background-size: cover;
+
+}
+
+.bgimg2 {
+    background-image: url(assets/bg2.jpeg);
+    height: 60vh;
+    background-size: cover;
+
+}
+
+.bgimg3 {
+    background-image: url(assets/bg3.jpeg);
+    height: 60vh;
+    background-size: cover;
+
+}
+
+.bgimg4 {
+    background-image: url(assets/bg4.jpeg);
+    height: 60vh;
+    background-size: cover;
+}
+
+.bgimg1>div>h1 {
+    color: white;
+    font-weight: lighter;
+    font-size: 3em;
+}
+
+.bgimg2>div>h1 {
+    color: white;
+    font-weight: lighter;
+    font-size: 3em;
+}
+
+.bgimg3>div>h1 {
+    color: white;
+    font-weight: lighter;
+    font-size: 3em;
+}
+
+.bgimg4>div>h1 {
+    color: white;
+    font-weight: lighter;
+    font-size: 3em;
+}
+
+.bgimg1>div>p {
+    color: white;
+    line-height: 25px;
+}
+
+.bgimg2>div>p {
+    color: white;
+    line-height: 25px;
+}
+
+.bgimg3>div>p {
+    color: white;
+    line-height: 25px;
+}
+
+.bgimg4>div>p {
+    color: white;
+    line-height: 25px;
+}
+
+.bgimg1>div {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 100px 0px 0px 650px;
+}
+
+.bgimg3>div {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 120px 0px 0px 650px;
+}
+
+.bgimg4>div {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 135px 0px 0px 300px;
+}
+
+.bgimg2>div {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 135px 0px 0px 300px;
+}
+
+.footer {
+    background-color: #272727;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    border-radius: 15px;
+}
+
+.footerheading {
+    margin: 30px;
+    font-size: 40px;
+
+}
+
+.ques {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.ques_container {
+    margin: 10px 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.underline {
+    border-bottom: 1px solid gray;
+}
+
+.arrow>img {
+    background-color: rgb(227, 228, 230);
+    border-radius: 100%;
+    width: 25px;
+}
+
+.arrow>img:hover {
+    opacity: 90%;
+    rotate: 180deg;
+    transition: all;
+}
+
+.footercontent {
+    display: flex;
+    flex-direction: column;
+}
+
+.helpcenter>p>a {
+    text-decoration: none;
+    color: #2763dc;
+}
+
+.any_ques_container {
+    margin: 10px 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.footersection {
+    background-color: black;
+    padding: 100px 80px;
+}
+
+
+@media screen and (max-width: 768px) {
+ 
+.featurecontainer{
+    display: flex;
+    flex-direction: column;
+}
+}
